@@ -50,7 +50,7 @@ public with sharing class sfpegObjectKeys_SVC extends sfpegListQuery_SVC {
     static final private Set<String> SPECIAL_OBJECTS = new Set<String>{
         'SalesforceContract','SalesforceContractFeed',
         'SalesforceInvoice','SalesforceInvoiceFeed',
-        'SalesforceQuote','SalesforceQuoteFeed','TenantBillingUsageEvent'};
+        'SalesforceQuote','SalesforceQuoteFeed','TenantBillingUsageEvent','AIWorksheetColProcEvent'};
 
     /***
     * @description  Override of the standard getdata() method to execute a OrgLimits.getMap().
