@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Permission Set providing access rights to all Apex classes required to use the sfpegList-utilities tabs</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>sfpegListUtilitiesUsage</label>
+    <tabSettings>
+        <tab>sfpegGovernorLimitsTab</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+    <tabSettings>
+        <tab>sfpegObjectCatalogTab</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+</PermissionSet>

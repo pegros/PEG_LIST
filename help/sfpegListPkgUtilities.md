@@ -124,3 +124,9 @@ Install it:
 - from [here ⬇️](https://login.salesforce.com/packaging/installPackage.apexp?p0=04td2000000VB8rAAG) for production orgs,
 - from [here ⬇️](https://test.salesforce.com/packaging/installPackage.apexp?p0=04td2000000VB8rAAG) for sandboxes,
 - or by adding the following relative URL to your Org domain: `/packaging/installPackage.apexp?p0=04td2000000VB8rAAG`
+
+### Dec 2026 - v1.5.0
+
+Version content:
+* Added the `sfpegListUtilitiesUsage` permission set to grant access to the
+two Lightning tabs included in the package. 
