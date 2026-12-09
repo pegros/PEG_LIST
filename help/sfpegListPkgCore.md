@@ -29,6 +29,18 @@ let them use the included components.
 ℹ️ This Package may be extended with some elements from the **[sfpegList-utilities](/help/sfpegListPkgUtilities.md)**
 or **[sfpegList-examples](/help/sfpegListPkgExamples.md)** packages of the same repository.
 
+⚠️ You also need to activate the `Use Lightning Web Security for Lightning web components and Aura components` option in the **Session Settings**. Otherwise, you might get an error message displayed when rendering most components.
+
+<table><tr><td>
+
+![Session Settings](/media/sfpegActionBarErrorFix.png)
+
+</td><td>
+
+![Rendering Error](/media/sfpegActionBarErrorMsg.png)
+
+</td></tr></table>
+
 ## Solution Principles
 
 Please refer to the [Component Configuration](/help/configuration.md) dedicated page to
